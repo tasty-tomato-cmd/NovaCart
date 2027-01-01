@@ -1,0 +1,6 @@
+storage/uploads/profiles/*
+!storage/uploads/profiles/admin-default.jpg
+storage/uploads/products/*
+!storage/uploads/products/.gitkeep
+storage/logs/*
+!storage/logs/.gitkeep
